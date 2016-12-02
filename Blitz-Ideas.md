@@ -14,7 +14,7 @@ Blitz topics will probably be related to project topics, but need not be. There 
 - Sympy
 - Object-oriented programming
 - Jupyter 
-
+- ggplot
 
 
 
