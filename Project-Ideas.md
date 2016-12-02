@@ -19,7 +19,7 @@ Projects should:
 ## Project areas
 
 ### Human Connectome Project (HCP)
-
+Perhaps something on the stats used in each paper published with HCP data. Ex. how many papers use modeling, vs. ttests, ANOVAs, etc. And maybe even go into if they were pre-registered/a priori vs. exploratory, and what their significance/accuracy was. Overall we'd get some interesting estimates on their relative reliability. May be too ambitious unless we can get Neurosynth to extract the info we need easily -Kirk. 
 
 ### Neurosynth
 
@@ -29,4 +29,7 @@ Projects should:
 
 ## Visualization
 
+
+## Other
+I've always thought it would be cool to program something that could figure out likes/dislikes based on behavior. On a simple platform with the end result being similar to Amazon suggesting "things you may also like because you just purchased.." -Kirk
 
