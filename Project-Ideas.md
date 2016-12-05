@@ -25,7 +25,7 @@ Perhaps something on the stats used in each paper published with HCP data. Ex. h
 
 
 ### Web scraping
-
+Perhaps something on the different languages used to publish scientific research (either human ex. English vs. Mandarin or coding ex. R vs Python). In other words, which languages should we teach our kids! -Kirk
 
 ## Visualization
 
