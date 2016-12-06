@@ -15,6 +15,8 @@ Blitz topics will probably be related to project topics, but need not be. There 
 - Object-oriented programming
 - Jupyter 
 - ggplot
+- Multiple Correspondence Analysis (MCA) in R
+- Eye-tracking cluster analysis in Python
 
 
 
