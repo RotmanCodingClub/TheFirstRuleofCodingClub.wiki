@@ -28,7 +28,7 @@ Perhaps something on the stats used in each paper published with HCP data. Ex. h
 Perhaps something on the different languages used to publish scientific research (either human ex. English vs. Mandarin or coding ex. R vs Python). In other words, which languages should we teach our kids! -Kirk
 
 ## Visualization
-
+Visualization of connectivity using TrackVis and/or Relationship Viewer. -Mike
 
 ## Other
 I've always thought it would be cool to program something that could figure out likes/dislikes based on behavior. On a simple platform with the end result being similar to Amazon suggesting "things you may also like because you just purchased.." -Kirk
